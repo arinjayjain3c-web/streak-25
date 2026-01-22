@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Multi-Page Website</title>
+
+  <!-- ✅ Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body class="bg-light">
+
+  <!-- ✅ NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Streak 24</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto gap-lg-2">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="blogs.html">Blogs</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+
+
+        <button id="themeToggle" class="btn btn-outline-light ms-lg-3 mt-3 mt-lg-0">
+  🌙 Dark Mode
+</button>
+</nav>
+   
+
+  <!-- ✅ HERO -->
+  <header class="py-5 text-center bg-body-tertiary">
+    <div class="container">
+      <h1 class="fw-bold display-5">Multi-Page Website 🚀</h1>
+      <p class="lead mt-2">Exploring navigation, layout and Bootstrap components</p>
+
+      <div class="d-flex justify-content-center gap-3 flex-wrap mt-4">
+        <a href="blogs.html" class="btn btn-primary btn-lg">View Blogs</a>
+        <a href="about.html" class="btn btn-outline-secondary btn-lg">About Me</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ✅ MAIN -->
+  <main class="py-5">
+    <div class="container">
+
+      <div class="row g-4">
+
+        <div class="col-md-6">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h2 class="h5 fw-bold">Overview</h2>
+              <p class="mb-0">
+                This website is part of my <strong>30 Days – 30 Websites</strong> challenge.
+                Today I started using <strong>Bootstrap</strong> to make my site faster and more responsive.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h2 class="h5 fw-bold">Website Pages</h2>
+              <ul class="mb-0">
+                <li>Home</li>
+                <li>About</li>
+                <li>Blogs</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h2 class="h5 fw-bold">What I Learned</h2>
+              <ul class="mb-0">
+                <li>Bootstrap Grid system (rows + columns)</li>
+                <li>Bootstrap Navbar + responsive menu</li>
+                <li>Cards and spacing utilities</li>
+                <li>Dark/Light mode toggle with JavaScript</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h2 class="h5 fw-bold">Next Steps</h2>
+              <p class="mb-0">
+                I’ll keep improving this site and add more Bootstrap components like forms,
+                buttons, and a better layout!
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ✅ FOOTER -->
+  <footer class="bg-dark text-light text-center py-4 mt-4">
+    <div class="container">
+      <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
+        <a class="text-light text-decoration-none" href="index.html">Home</a>
+        <a class="text-light text-decoration-none" href="about.html">About</a>
+        <a class="text-light text-decoration-none" href="blogs.html">Blogs</a>
+        <a class="text-light text-decoration-none" href="https://www.linkedin.com/in/arinjay-jain-340b34380" target="_blank">LinkedIn</a>
+      </div>
+      <p class="mb-0">30 Days 30 Websites Challenge 💻</p>
+    </div>
+  </footer>
+
+  <!-- ✅ Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ✅ Theme Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
